@@ -1,0 +1,6 @@
+id=linger_mini
+name=Linger mini
+version=r1.3.0 mini
+versionCode=15
+author=Error 417
+description=Retencao de apps em RAM (lmkd + cached processes) com tela desligada, arranque rapido, fluidez a 60 Hz e economia de bateria sem cortar notificacoes. Config central em config.sh, uninstall que restaura o sistema, compativel com Android 17 (memory limiter).
