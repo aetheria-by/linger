@@ -1,5 +1,8 @@
 ### Linger
 
+**Version:** r1.4.0
+
+
 KernelSU module: keeps apps in RAM with the screen off, with fast launching and smooth 60 Hz performance without cutting notifications or apps.
 
 What it does:
