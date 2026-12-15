@@ -1,5 +1,8 @@
 ### Linger
 
+**Versió:** r1.4.0
+
+
 Mòdul per a KernelSU: manté les aplicacions a la RAM amb la pantalla apagada, obertura ràpida i fluïdesa a 60 Hz sense tallar notificacions ni aplicacions.
 
 Què fa:
