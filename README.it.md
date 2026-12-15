@@ -1,5 +1,8 @@
 ### Linger
 
+**Versione:** r1.4.0
+
+
 Modulo per KernelSU: mantiene le app nella RAM con lo schermo spento, avvio rapido e fluidità a 60 Hz senza interrompere notifiche né app.
 
 Che cosa fa:
