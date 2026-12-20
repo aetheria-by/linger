@@ -1,23 +1,41 @@
 ### Linger
 
-**Versão:** r1.4.0
+**Versão:** r15
 
-Módulo para KernelSU: mantém os apps na RAM com a tela desligada, abertura rápida e fluidez a 60 Hz sem cortar notificações nem apps.
+- Aplicativos vivos na RAM depois de abertos
+- Migração do ocioso para a ZRAM sob pressão
+- ZRAM forçada em 3 GB
+- Desenho cinco por três
+- Freezer de aplicativos em cache desligado
+- Limite de processos em segundo plano removido
+- Phantom Process Killer desligado e teto elevado
+- Baldes de espera puxados para ativo
+- Exceção no Doze para os principais
+- Bateria adaptativa desligada
+- Espera de aplicativo desligada
+- Otimização de bateria neutralizada
+- Limitador de memória neutralizado
+- Proteção na fila de morte
+- Compactação de aplicativos em cache ligada
+- Tempo máximo de processo vazio elevado
+- Trava contra ressincronização do Google Play Services
+- Pressão de cache de arquivos reduzida
+- Proteção do conjunto de trabalho no MGLRU
+- Pool de processos pré-criados ligado
+- Coletor de lixo que devolve memória sem matar
+- Cache do endereço de acordar de cada aplicativo
+- Escalonador de armazenamento direto
+- Leitura adiantada em 128
+- Fila de armazenamento maior
+- Escrita em segundo plano espaçada
+- Piso de fluidez em 60 Hz
+- Sem queda para 30 Hz ou menos
+- Substituição de taxa por aplicativo desligada
+- Caminho do quadro encurtado
+- Sem espera de sinal e contrapressão
+- Três buffers de quadro
+- Escalas de animação intocadas
+- Registro em linger.log
+- Uninstall que restaura o sistema
 
-O que faz:
-
-- Retenção de apps em RAM com a tela desligada (lmkd + processos em cache), como no iOS.
-- Abertura rápida e fluidez a 60 Hz, sem mexer nas escalas de animação.
-- Economia de bateria com a tela desligada, sem matar notificações nem apps.
-- Configuração central em `config.sh`, cada frente atrás de uma flag.
-- `uninstall.sh` repõe o sistema.
-
-### Uso
-
-1. Instale o ZIP pelo KernelSU.
-2. Reinicie.
-3. Para reter apps específicos, preencha `RETAIN_PKGS` em `config.sh` com os pacotes, um por linha.
-
-### Aviso
-
-Não testado no aparelho. Teste pendente: notificações com a tela desligada, abertura de apps, fluidez e bateria.
+Depois de instalar e reiniciar, espera cinco minutos para o sistema se adaptar antes de julgar a fluidez.

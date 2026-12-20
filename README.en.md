@@ -1,24 +1,41 @@
 ### Linger
 
-**Version:** r1.4.0
+**Version:** r15
 
+- Apps kept alive in RAM after being opened
+- Idle pages migrated to ZRAM under pressure
+- ZRAM forced to 3 GB
+- Five-by-three design
+- Cached-apps freezer disabled
+- Background process limit removed
+- Phantom Process Killer disabled and ceiling raised
+- Standby buckets pulled to active
+- Doze exemption for the main apps
+- Adaptive battery disabled
+- App standby disabled
+- Battery optimization neutralized
+- Memory limiter neutralized
+- Protection in the kill queue
+- Cached-apps compaction enabled
+- Maximum empty-process time raised
+- Lock against Google Play Services resync
+- Reduced file-cache pressure
+- Working-set protection in MGLRU
+- Pre-created process pool enabled
+- Garbage collector that returns memory without killing
+- Wake-up address cache for each app
+- Direct storage scheduler
+- Read-ahead at 128
+- Larger storage queue
+- Spaced-out background writes
+- Smoothness floor at 60 Hz
+- No drop to 30 Hz or below
+- Per-app refresh-rate override disabled
+- Shortened frame path
+- No fence waiting or backpressure
+- Three frame buffers
+- Animation scales untouched
+- Logging in linger.log
+- Uninstall that restores the system
 
-KernelSU module: keeps apps in RAM with the screen off, with fast launching and smooth 60 Hz performance without cutting notifications or apps.
-
-What it does:
-
-- Keeps apps in RAM with the screen off (lmkd + cached processes), as on iOS.
-- Fast launching and smooth 60 Hz performance, without changing the animation scales.
-- Battery saving with the screen off, without killing notifications or apps.
-- Central configuration in `config.sh`, with each area behind a flag.
-- `uninstall.sh` restores the system.
-
-### Usage
-
-1. Install the ZIP through KernelSU.
-2. Reboot.
-3. To keep specific apps, fill in `RETAIN_PKGS` in `config.sh` with the packages, one per line.
-
-### Warning
-
-Not tested on a device. Testing pending: notifications with the screen off, app launching, smoothness and battery.
+After installing and rebooting, wait five minutes for the system to settle before judging smoothness.
